@@ -1,1 +1,1 @@
-Welcome to the codeplay0314.github.io wiki!
+Welcome to visit [codeplay0314.com](codeplay0314.com)!
